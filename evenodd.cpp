@@ -13,4 +13,5 @@ else{
     cout << "Odd number";
 }
 return 0;
-}
+    
+};
