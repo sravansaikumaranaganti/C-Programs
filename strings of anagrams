@@ -1,0 +1,36 @@
+#include <iostream>
+#include <string>
+#include <cctype>
+using namespace std;
+int main(){
+bool ofAnagram(const string& s1 : const string& s2)
+int count[256] = {0};
+for(unsinged char(c) : s1){
+if(!isspace(c))
+count(tolower(c))++;
+}
+for(unsinged char(c) : s2){
+if(!isspace(c))
+count(tolower(c))--;
+}
+for(i=0;i<256;i++){
+if(count[i]!=0)
+return flase;
+}
+return true;
+}
+int main(){
+int stirng,str1,str2;
+cout <<"enter the string 1";
+getline(cin,str1);
+cout <<"enter the string 2";
+getline(cin,str2);
+if(areAnagram(str1,str2))
+{
+cout <<"it is an arngram:"<<endl;
+}
+else{
+cout <<"it is not anagram:"<<endl;
+}
+return 0;
+}
