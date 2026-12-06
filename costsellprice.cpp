@@ -15,5 +15,5 @@ else{
 printf("no loss no profit");
 }
   return 0;
-}
+};
   
