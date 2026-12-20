@@ -33,4 +33,4 @@ else{
 cout <<"it is not anagram:"<<endl;
 }
 return 0;
-}
+};;
